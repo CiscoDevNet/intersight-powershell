@@ -17,11 +17,11 @@ jobs:
     steps:
       # Checks-out the repository under $GITHUB_WORKSPACE, so the job can access it
       - name: "Checkout the code to build it."
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       
       #set dotnet environment
       - name: "set the dotnet environment"
-        uses: actions/setup-dotnet@v1
+        uses: actions/setup-dotnet@871f041373faaad213a635d9afb62905ec029bbb # v1.10.1
         with:
             dotnet-version: '3.1.x'
 
@@ -31,7 +31,7 @@ jobs:
         shell: pwsh
 
       - name: Archive Providers
-        uses: actions/upload-artifact@v1
+        uses: actions/upload-artifact@3446296876d12d4e3a0f3145a3c87e67bf0a16b5 # v1.0.0
         with:
          name: Intersight.PowerShell
          path: Intersight.PowerShell
